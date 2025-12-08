@@ -1,0 +1,19 @@
+# Ignore Terraform state files
+*.tfstate
+*.tfstate.*
+
+# Ignore all tfvars (usually contain secrets)
+*.tfvars
+
+# But DO NOT ignore this file
+!terraform.tfvars
+
+# Ignore crash logs
+crash.log
+
+# Ignore Terraform working directory
+.terraform/
+
+# Ignore plan output files
+*.tfplan
+*.tfplan.*
